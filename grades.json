@@ -3225,9 +3225,9 @@
       "10",
       null,
       "10",
-      null,
-      null,
-      null,
+      "6",
+      "10",
+      "10",
       null,
       null,
       null
@@ -3291,11 +3291,11 @@
       null,
       null,
       "10",
-      null,
-      null,
-      null,
-      null,
-      null,
+      "6",
+      "6",
+      "6",
+      "10",
+      "10",
       null,
       null,
       null
@@ -5001,6 +5001,6 @@
       null
     ]
   },
-  "updatedAt": "2026-12-18T02:45:39.118Z",
+  "updatedAt": "2026-12-18T02:55:26.152Z",
   "dataRevision": "2026-09-16-roster-110-v1"
 }
